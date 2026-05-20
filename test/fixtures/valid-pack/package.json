@@ -1,0 +1,12 @@
+{
+  "name": "demo-pack",
+  "version": "1.0.0",
+  "description": "Demo skills pack for testing",
+  "openclaw": {
+    "minVersion": "2026.5.19",
+    "skills": [
+      {"name": "demo-skill", "categories": ["demo"]},
+      {"name": "hello-skill", "categories": ["greeting"]}
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "openclaw-skills-packager",
+  "version": "1.0.0",
+  "description": "Package, validate, and distribute OpenClaw skills - like npm publish for Skills 🦞",
+  "main": "bin/osp.js",
+  "bin": {
+    "openclaw-skills-packager": "./bin/osp.js",
+    "osp": "./bin/osp.js"
+  },
+  "scripts": {
+    "test": "node bin/osp.js validate ./test/fixtures/valid-pack",
+    "start": "node bin/osp.js"
+  },
+  "keywords": ["openclaw", "skills", "packager", "cli", "agent"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jingchang0623-crypto/openclaw-skills-packager"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "schemas/"
+  ]
+}
